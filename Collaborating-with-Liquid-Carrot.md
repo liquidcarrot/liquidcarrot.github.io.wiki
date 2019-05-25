@@ -60,10 +60,13 @@ _Use this if you are on Linux_
 https://www.youtube.com/watch?v=oxuRxtrO2Ag
 
 ***
+### Version Control Systems
 
-### Using Git & Github:
+> Version control systems are a category of software tools that help a software team manage changes to source code over time. Version control software keeps track of every modification to the code in a special kind of database. [source](https://www.atlassian.com/git/tutorials/what-is-version-control)
 
-#### How to fork & clone a repo
+#### Using Git & Github:
+
+##### How to fork & clone a repo
 _Try doing this with https://github.com/liquidcarrot/carrot_
 
 https://help.github.com/en/articles/fork-a-repo

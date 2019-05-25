@@ -34,7 +34,9 @@ https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18
 #### Quick intro to VSCode IDE
 https://www.youtube.com/watch?v=Sdg0ef2PpBw
 
-#### Configuring Git after it's Downloaded (Use: "Setting your git username for every repository")
+#### Configuring Git after it's Downloaded
+_Use: "Setting your git username for every repository"_
+
 https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer
 
 # Tools
@@ -42,7 +44,8 @@ https://help.github.com/en/articles/setting-your-username-in-git#setting-your-gi
 ### Using Git & Github:
 
 #### How to fork & clone a repo
-(Try doing this with https://github.com/liquidcarrot/carrot)
+_Try doing this with https://github.com/liquidcarrot/carrot_
+
 https://help.github.com/en/articles/fork-a-repo
 
 ### JavaScript Sandbox Environments

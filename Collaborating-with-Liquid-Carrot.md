@@ -39,7 +39,7 @@ _Use: "Setting your git username for every repository"_
 
 https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer
 
-# Tools
+# 🛠 Tools 
 
 ### Using Git & Github:
 
@@ -55,7 +55,7 @@ https://help.github.com/en/articles/fork-a-repo
 > Online code editor and front-end web developer community
 https://codepen.io/
 
-# Getting familiar with JavaScript
+# 👩‍💻 Getting familiar with JavaScript
 
 #### Introduction to JavaScript
 https://scrimba.com/g/gintrotojavascript
@@ -66,7 +66,7 @@ https://scrimba.com/g/gintrotoes6
 #### Modern JavaScript (ES6+)
 https://scrimba.com/g/ges6
 
-# Best practices
+# 💯 Best practices 
 
 #### Test Driven Development by Eric Elliot
 https://medium.com/javascript-scene/tdd-changed-my-life-5af0ce099f80

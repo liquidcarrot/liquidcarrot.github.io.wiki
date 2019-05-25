@@ -6,23 +6,30 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 # Setting up your Development Environment
 
-### Ubuntu Linux:
+### 💻 OS: Ubuntu Linux
 
 #### Installing Node.js + NPM on Ubuntu
 https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
 
-#### Installing VisualStudio Code on Ubuntu (Comes with Git installed) (We love this IDE, but you can use whatever you want!)
-https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/ 
+#### Installing VisualStudio Code on Ubuntu
+https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/
 
---- If you don't use VSCode, check this out! --
+> Notes:
+> 1. Comes with Git installed
+> 2. We love this IDE, but you can use whatever you want!
 
 #### Installing Git 
-(Use: "Installing Git with Default Packages")
+
+_Use: "Installing Git with Default Packages"_
+
 https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18-04
 
---- And check out the rest no matter what! --
+> Notes:
+> 1. If you're already using VSCode you don't need this
 
-### All Operating Systems:
+***
+
+### 💻 OS: All 
 
 #### Quick intro to VSCode IDE
 https://www.youtube.com/watch?v=Sdg0ef2PpBw
@@ -32,11 +39,18 @@ https://help.github.com/en/articles/setting-your-username-in-git#setting-your-gi
 
 # Tools
 
-#### Using Git & Github:
+### Using Git & Github:
 
 #### How to fork & clone a repo
 (Try doing this with https://github.com/liquidcarrot/carrot)
 https://help.github.com/en/articles/fork-a-repo
+
+### JavaScript Sandbox Environments
+> A software sandbox is no different than a sandbox built for a child to play. We simulate a real environment but with restrictions on what can happen. [source (adapted)](https://stackoverflow.com/questions/2126174/what-is-sandboxing)
+
+#### Codepen
+> Online code editor and front-end web developer community
+https://codepen.io/
 
 # Getting familiar with JavaScript
 

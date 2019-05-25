@@ -41,19 +41,32 @@ https://help.github.com/en/articles/setting-your-username-in-git#setting-your-gi
 
 # 🛠 Tools 
 
+### JavaScript Sandbox Environments
+> A software sandbox is no different than a sandbox built for a child to play. We simulate a real environment but with restrictions on what can happen. [source (adapted)](https://stackoverflow.com/questions/2126174/what-is-sandboxing)
+
+#### Codepen
+> Online code editor and front-end web developer community
+
+https://codepen.io/
+
+***
+
+### Terminals
+
+#### Beginner's Guide to the Bash Terminal
+
+_Use this if you are on Linux_
+
+https://www.youtube.com/watch?v=oxuRxtrO2Ag
+
+***
+
 ### Using Git & Github:
 
 #### How to fork & clone a repo
 _Try doing this with https://github.com/liquidcarrot/carrot_
 
 https://help.github.com/en/articles/fork-a-repo
-
-### JavaScript Sandbox Environments
-> A software sandbox is no different than a sandbox built for a child to play. We simulate a real environment but with restrictions on what can happen. [source (adapted)](https://stackoverflow.com/questions/2126174/what-is-sandboxing)
-
-#### Codepen
-> Online code editor and front-end web developer community
-https://codepen.io/
 
 # 👩‍💻 Getting familiar with JavaScript
 

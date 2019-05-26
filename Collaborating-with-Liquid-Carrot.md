@@ -69,6 +69,11 @@ _Try doing this with https://github.com/liquidcarrot/carrot_
 
 https://help.github.com/en/articles/fork-a-repo
 
+#### ✨ Custom Git Configuration
+_not needed i.e. enhancement (potentially)_
+
+https://blog.scottnonnenberg.com/better-git-configuration/
+
 # 👩‍💻 Getting familiar with JavaScript
 
 #### Introduction to JavaScript

@@ -82,6 +82,19 @@ _Try doing this with https://github.com/liquidcarrot/carrot_
 
 https://help.github.com/en/articles/fork-a-repo
 
+_How to set 🥕 Carrot as your upstream_
+
+`git remote add upstream git@github.com:liquidcarrot/carrot.git`
+
+_To check if it was successful:_
+
+`git remote -v`
+
+
+> Notes:
+> 1. This well help keep your local copy of `carrot` synced with the latest changes
+> 2. If this was successful you should see upstream when you run `git remote -v`
+
 #### ✨ Custom Git Configuration
 _We use this configuration as our default_
 

@@ -82,14 +82,17 @@ _Try doing this with https://github.com/liquidcarrot/carrot_
 
 https://help.github.com/en/articles/fork-a-repo
 
-_How to set 🥕 Carrot as your upstream_
+Immediately after successfully cloning your fork
+
+Go into the new folder `carrot` using `cd carrot/`
+
+And then, set 🥕 Carrot as your upstream
 
 `git remote add upstream git@github.com:liquidcarrot/carrot.git`
 
 _To check if it was successful:_
 
 `git remote -v`
-
 
 > Notes:
 > 1. This well help keep your local copy of `carrot` synced with the latest changes

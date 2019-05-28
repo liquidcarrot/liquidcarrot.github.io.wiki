@@ -97,8 +97,8 @@ _We use this configuration as our default_
     autocrlf = input
 [alias]
     s = status -s
-    lg = log --oneline --decorate --graph``
-    g = grep --break --heading --line-number``
+    lg = log --oneline --decorate --graph
+    g = grep --break --heading --line-number
 [pull]
     rebase = true
 ```

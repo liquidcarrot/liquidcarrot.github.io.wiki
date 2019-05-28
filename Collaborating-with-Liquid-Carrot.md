@@ -8,19 +8,19 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 ### 💻 OS: Ubuntu Linux
 
-#### Installing Node.js + NPM on Ubuntu
+#### 📜 Installing Node.js + NPM on Ubuntu
 _Make sure to use "Install Node.js from the NodeSource repository"_
 
 https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
 
-#### Installing VisualStudio Code on Ubuntu
+#### 📜 Installing VisualStudio Code on Ubuntu
 https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/
 
 > Notes:
 > 1. Comes with Git installed
 > 2. We love this IDE, but you can use whatever you want!
 
-#### Installing Git 
+#### 📜 Installing Git 
 
 _Use: "Installing Git with Default Packages"_
 
@@ -33,10 +33,10 @@ https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18
 
 ### 💻 OS: All 
 
-#### Quick intro to VSCode IDE
+#### 🎥 Quick intro to VSCode IDE
 https://www.youtube.com/watch?v=Sdg0ef2PpBw
 
-#### Configuring Git after it's Downloaded
+#### 📜 Configuring Git after it's Downloaded
 _Use: "Setting your git username for every repository"_
 
 https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer
@@ -46,7 +46,7 @@ https://help.github.com/en/articles/setting-your-username-in-git#setting-your-gi
 ### JavaScript Sandbox Environments
 > A software sandbox is no different than a sandbox built for a child to play. We simulate a real environment but with restrictions on what can happen. [source (adapted)](https://stackoverflow.com/questions/2126174/what-is-sandboxing)
 
-#### Codepen
+#### ⛏️ Codepen
 > Online code editor and front-end web developer community
 
 https://codepen.io/
@@ -55,7 +55,7 @@ https://codepen.io/
 
 ### Terminals
 
-#### Generating SSH Keys 💻 OS: Linux & Mac
+#### 📜 Generating SSH Keys | 💻 OS: Linux & Mac
 
 https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54
 
@@ -63,9 +63,7 @@ https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54
 > 1. SSH Keys are like passwords, don't share them!
 > 2. SSH Keys are a good way to connect to things through your terminal
 
-#### Beginner's Guide to the Bash Terminal
-
-_Use this if you are on Linux_
+#### 🎥 Beginner's Guide to the Bash Terminal | 💻 OS: Linux
 
 https://www.youtube.com/watch?v=oxuRxtrO2Ag
 
@@ -74,12 +72,12 @@ https://www.youtube.com/watch?v=oxuRxtrO2Ag
 
 > Version control systems are a category of software tools that help a software team manage changes to source code over time. Version control software keeps track of every modification to the code in a special kind of database. [source](https://www.atlassian.com/git/tutorials/what-is-version-control)
 
-#### Interactive Git Tutorials
+#### ▶️ How to Use Git: Interactive Git Tutorials
 _You can go straight to lesson one [here](https://www.katacoda.com/courses/git/1)_
 
 https://www.katacoda.com/courses/git/
 
-#### Git & Github: How to fork & clone a repo
+#### 📜 Git & Github: How to fork & clone a repo
 _Try doing this with https://github.com/liquidcarrot/carrot_
 
 https://help.github.com/en/articles/fork-a-repo
@@ -107,23 +105,23 @@ To edit your git configuration file type this into your terminal
 `git config --edit --global`
 
 _For some crazy git config settings, check this out!_
-https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
+📜 https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
 
 # 👩‍💻 Getting familiar with JavaScript
 
-#### Introduction to JavaScript
+#### ▶️ Introduction to JavaScript
 https://scrimba.com/g/gintrotojavascript
 
-#### "Advanced" JavaScript Features
+#### ▶️ "Advanced" JavaScript Features
 https://scrimba.com/g/gintrotoes6
 
-#### Modern JavaScript (ES6+)
+#### ▶️ Modern JavaScript (ES6+)
 https://scrimba.com/g/ges6
 
 # 💯 Best practices 
 
-#### Test Driven Development by Eric Elliot
+#### 📜 Test Driven Development by Eric Elliot
 https://medium.com/javascript-scene/tdd-changed-my-life-5af0ce099f80
 
-#### Composing Software by Eric Elliot (Comprehensive Series)
+#### 📜 Composing Software by Eric Elliot (Comprehensive Series)
 https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea 

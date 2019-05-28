@@ -85,9 +85,23 @@ _Try doing this with https://github.com/liquidcarrot/carrot_
 https://help.github.com/en/articles/fork-a-repo
 
 #### ✨ Custom Git Configuration
-_not needed i.e. enhancement (potentially)_
+_We use this configuration as our default_
 
-https://blog.scottnonnenberg.com/better-git-configuration/
+```
+[user]
+    email = your.email@gmail.com
+    name = Your Name
+[push]
+    default = simple
+[core]
+    autocrlf = input
+[alias]
+    s = status -s
+    lg = log --oneline --decorate --graph``
+    g = grep --break --heading --line-number``
+[pull]
+    rebase = true
+```
 
 # 👩‍💻 Getting familiar with JavaScript
 

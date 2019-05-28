@@ -103,6 +103,9 @@ _We use this configuration as our default_
     rebase = true
 ```
 
+_For some crazy git config stuff, check this out!_
+https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
+
 # 👩‍💻 Getting familiar with JavaScript
 
 #### Introduction to JavaScript

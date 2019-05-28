@@ -53,6 +53,14 @@ https://codepen.io/
 
 ### Terminals
 
+#### Generating SSH Keys 💻 OS: Linux & Mac
+
+https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54
+
+> Notes:
+> 1. SSH Keys are like passwords, don't share them!
+> 2. SSH Keys are a good way to connect to things through your terminal
+
 #### Beginner's Guide to the Bash Terminal
 
 _Use this if you are on Linux_

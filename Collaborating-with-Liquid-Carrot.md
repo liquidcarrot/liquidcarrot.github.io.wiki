@@ -9,6 +9,8 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 ### 💻 OS: Ubuntu Linux
 
 #### Installing Node.js + NPM on Ubuntu
+_Make sure to use "Install Node.js from the NodeSource repository"_
+
 https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
 
 #### Installing VisualStudio Code on Ubuntu

@@ -106,7 +106,7 @@ _We use this configuration as our default_
 To edit your git configuration file type this into your terminal
 `git config --edit --global`
 
-_For some crazy git config stuff, check this out!_
+_For some crazy git config settings, check this out!_
 https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
 
 # 👩‍💻 Getting familiar with JavaScript

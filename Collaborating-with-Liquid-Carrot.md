@@ -139,5 +139,8 @@ https://scrimba.com/g/ges6
 #### 📜 Test Driven Development by Eric Elliot
 https://medium.com/javascript-scene/tdd-changed-my-life-5af0ce099f80
 
+#### 📜 Unit Testing with Mocha and Chai
+https://codeburst.io/javascript-unit-testing-using-mocha-and-chai-1d97d9f18e71
+
 #### 📜 Composing Software by Eric Elliot (Comprehensive Series)
 https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea 

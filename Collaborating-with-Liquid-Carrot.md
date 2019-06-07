@@ -143,4 +143,7 @@ https://medium.com/javascript-scene/tdd-changed-my-life-5af0ce099f80
 https://codeburst.io/javascript-unit-testing-using-mocha-and-chai-1d97d9f18e71
 
 #### 📜 Composing Software by Eric Elliot (Comprehensive Series)
-https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea 
+https://medium.com/javascript-scene/composing-software-an-introduction-27b72500d6ea
+
+### 📜 Writing Good Commit Messages
+https://chris.beams.io/posts/git-commit/

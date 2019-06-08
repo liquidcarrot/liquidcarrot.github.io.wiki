@@ -172,7 +172,6 @@ _To check if it was successful:_
 > 1. Comes with Git installed
 > 2. We love this IDE, but you can use whatever you want!
 
-### Guides & Resources
-
-🎥 Quick intro to VSCode IDE
-https://www.youtube.com/watch?v=Sdg0ef2PpBw
+| * | 🎓 Learn more | * |
+| - | ------------- | - |
+| - | [🎥 Quick intro to VSCode IDE](https://www.youtube.com/watch?v=Sdg0ef2PpBw) -> **OS: Linux** | - |

@@ -43,6 +43,13 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 [📜 Generate an SSH key](https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54)
 
 ## 3. Adding your SSH Keys to GitHub
+> 💡 **Why it's useful**
+>
+> TBD
+>
+> 📌 **More info**
+>
+> TBD
 
 [📜 Adding a new SSH key to your GitHub account](https://help.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account)
 

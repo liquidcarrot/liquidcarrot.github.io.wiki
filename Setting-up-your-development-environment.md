@@ -134,9 +134,9 @@ We'll be editing the `.gitconfig` file directly to save some typing
 >
 > TBD
 
-_Try doing this with https://github.com/liquidcarrot/carrot_
+1. Read this: [📜 How-to: fork a repo](https://help.github.com/en/articles/fork-a-repo)
 
-https://help.github.com/en/articles/fork-a-repo
+2. When cloning use this URL: `https://github.com/liquidcarrot/carrot` 
 
 ***
 

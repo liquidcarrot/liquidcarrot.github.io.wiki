@@ -1,66 +1,129 @@
-### 💻 OS: Ubuntu Linux
+Hello prospective carrot! 👋
 
-#### 📜 Installing Node.js + NPM on Ubuntu
-_Make sure to use "Install Node.js from the NodeSource repository"_
+Thanks for considering collaborating with us in making Carrot the best JavaScript library for AI in the world 🌍
 
-https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
+To help you get started we've curated a list of guides and steps to follow. Please take some time to read them and feel free to reach out with any questions you might have: people@liquidcarrot.io
 
-#### 📜 Installing VisualStudio Code on Ubuntu
-https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/
+## 1. Opening the terminal
+> 💡 **Why it's useful**
+>
+> To access open source code, edit code, run it, and do almost _anything_ related to development you'll be using the terminal.
+>
+> 📌 **More info**
+>
+> Terminals, also known as command lines or consoles, allow us to send simple text commands to our computer to do things like navigate through a directory (folder) or copy a file, and form the basis for more complex automation and programming skills.
 
-> Notes:
-> 1. Comes with Git installed
-> 2. We love this IDE, but you can use whatever you want!
+**Mac**
 
-#### 📜 Installing Git 
+[📜 How to use terminal on mac](https://macpaw.com/how-to/use-terminal-on-mac)
 
-_Use: "Installing Git with Default Packages"_
+**Windows**
 
-https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18-04
+[📜 How do I open terminal in windows?](https://www.quora.com/How-do-I-open-terminal-in-windows)
+
+**Ubuntu Linux**
+
+[📜 How do I open a terminal?](https://askubuntu.com/questions/183775/how-do-i-open-a-terminal)
+
+| * | 🎓 Learn more | * |
+| - | ------------- | - |
+| - | [🎥 Beginner's Guide to the Bash Terminal](https://www.youtube.com/watch?v=oxuRxtrO2Ag) -> **OS: Linux** | - |
+
+## 2. Generating SSH Keys
+> 💡 **Why it's useful**
+>
+> SSH Keys are a good way to connect to things through your terminal
+>
+> 📌 **More info**
+>
+> SSH Keys are like passwords, don't share them!
+
+**Mac & Linux**
+
+[📜 Generate an SSH key](https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54)
+
+## 3. Installing Git
+> 💡 **Why it's useful**
+>
+> Git helps you save your code changes and makes sure you can go back to a previous version if things go wrong
+>
+> 📌 **More info**
+>
+> Git is a version control system. Version control systems are a category of software tools that help a software team manage changes to source code over time. Version control software keeps track of every modification to the code in a special kind of database. [source (adapted)](https://www.atlassian.com/git/tutorials/what-is-version-control)
+
+**Ubuntu Linux**
+
+❗ Use: "Installing Git with Default Packages"
+
+[📜 How to install Git on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18-04)
 
 > Notes:
 > 1. If you're already using VSCode you don't need this
 
-***
+## 4. Configuring Git
+> 💡 **Why it's useful**
+>
+> TBD
+>
+> 📌 **More info**
+>
+> TBD
 
-### 💻 OS: All 
-
-#### 🎥 Quick intro to VSCode IDE
-https://www.youtube.com/watch?v=Sdg0ef2PpBw
-
-#### 📜 Configuring Git after it's Downloaded
-_Use: "Setting your git username for every repository"_
+❗ Use: "Setting your git username for every repository"
 
 https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer
 
-### Terminals
+### Guides & Resources
 
-#### 📜 Generating SSH Keys | 💻 OS: Linux & Mac
-
-https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54
-
-> Notes:
-> 1. SSH Keys are like passwords, don't share them!
-> 2. SSH Keys are a good way to connect to things through your terminal
-
-#### 🎥 Beginner's Guide to the Bash Terminal | 💻 OS: Linux
-
-https://www.youtube.com/watch?v=oxuRxtrO2Ag
-
-***
-### Version Control Systems
-
-> Version control systems are a category of software tools that help a software team manage changes to source code over time. Version control software keeps track of every modification to the code in a special kind of database. [source](https://www.atlassian.com/git/tutorials/what-is-version-control)
-
-#### ▶️ How to Use Git: Interactive Git Tutorials
+▶️ How to Use Git: Interactive Git Tutorials
 _You can go straight to lesson one [here](https://www.katacoda.com/courses/git/1)_
 
 https://www.katacoda.com/courses/git/
 
-#### 📜 Git & Github: How to fork & clone a repo
+## 5. Add a custom git configuration
+> 💡 **Why it's useful**
+>
+> TBD
+>
+> 📌 **More info**
+>
+> TBD
+
+To edit your git configuration file type this into your terminal
+`git config --edit --global`
+
+Copy and paste the following on a newline immediately after your [user] settings
+```
+[push]
+    default = simple
+[core]
+    autocrlf = input
+[alias]
+    s = status -s
+    lg = log --oneline --decorate --graph
+    g = grep --break --heading --line-number
+[pull]
+    rebase = true
+```
+
+_For some crazy git config settings, check this out!_
+📜 https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
+
+
+## 6. Forking & cloning a repo from Github
+> 💡 **Why it's useful**
+>
+> TBD
+>
+> 📌 **More info**
+>
+> TBD
+
 _Try doing this with https://github.com/liquidcarrot/carrot_
 
 https://help.github.com/en/articles/fork-a-repo
+
+***
 
 Immediately after successfully cloning your fork
 
@@ -78,27 +141,38 @@ _To check if it was successful:_
 > 1. This well help keep your local copy of `carrot` synced with the latest changes
 > 2. If this was successful you should see upstream when you run `git remote -v`
 
-#### ✨ Custom Git Configuration
-_We use this configuration as our default_
+## 7. Installing Node.js + NPM
+> 💡 **Why it's useful**
+>
+> TBD
+>
+> 📌 **More info**
+>
+> TBD
 
-```
-[user]
-    email = your.email@gmail.com
-    name = Your Name
-[push]
-    default = simple
-[core]
-    autocrlf = input
-[alias]
-    s = status -s
-    lg = log --oneline --decorate --graph
-    g = grep --break --heading --line-number
-[pull]
-    rebase = true
-```
+**Ubuntu Linux**
 
-To edit your git configuration file type this into your terminal
-`git config --edit --global`
+❗ Use "Install Node.js from the NodeSource repository"
 
-_For some crazy git config settings, check this out!_
-📜 https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
+[📜 How to install nodejs on Ubuntu 18.04](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/)
+
+## 8. Installing Visual Studio Code IDE
+> 💡 **Why it's useful**
+>
+> TBD
+>
+> 📌 **More info**
+>
+> TBD
+
+**Ubuntu Linux**
+[📜 How to install visual studio code on Ubuntu 18.04](https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/)
+
+> Notes:
+> 1. Comes with Git installed
+> 2. We love this IDE, but you can use whatever you want!
+
+### Guides & Resources
+
+🎥 Quick intro to VSCode IDE
+https://www.youtube.com/watch?v=Sdg0ef2PpBw

@@ -163,14 +163,10 @@ _To check if it was successful:_
 >
 > 📌 **More info**
 >
-> TBD
+> An Integrated Development Environment (IDE) is a program that facilitates software development by various software-related tasks to be done in a single application. Most include debugging support, version control, syntax highlighting, code browsing features, and even an integrated terminal to run commands. [source](https://www.techopedia.com/definition/26860/integrated-development-environment-ide)
 
 **Ubuntu Linux**
 [📜 How to install visual studio code on Ubuntu 18.04](https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/)
-
-> Notes:
-> 1. Comes with Git installed
-> 2. We love this IDE, but you can use whatever you want!
 
 | * | 🎓 Learn more | * |
 | - | ------------- | - |

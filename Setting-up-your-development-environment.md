@@ -42,7 +42,11 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 [📜 Generate an SSH key](https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54)
 
-## 3. Installing Git
+## 3. Adding your SSH Keys to GitHub
+
+[📜 Adding a new SSH key to your GitHub account](https://help.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account)
+
+## 4. Installing Git
 > 💡 **Why it's useful**
 >
 > Git helps you save your code changes and makes sure you can go back to a previous version if things go wrong
@@ -60,7 +64,7 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 > Notes:
 > 1. If you're already using VSCode you don't need this
 
-## 4. Configuring Git
+## 5. Configuring Git
 > 💡 **Why it's useful**
 >
 > TBD
@@ -76,11 +80,12 @@ https://help.github.com/en/articles/setting-your-username-in-git#setting-your-gi
 ### Guides & Resources
 
 ▶️ How to Use Git: Interactive Git Tutorials
+
 _You can go straight to lesson one [here](https://www.katacoda.com/courses/git/1)_
 
 https://www.katacoda.com/courses/git/
 
-## 5. Add a custom git configuration
+## 6. Add a custom git configuration
 > 💡 **Why it's useful**
 >
 > TBD
@@ -110,7 +115,7 @@ _For some crazy git config settings, check this out!_
 📜 https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
 
 
-## 6. Forking & cloning a repo from Github
+## 7. Forking & cloning a repo from Github
 > 💡 **Why it's useful**
 >
 > TBD
@@ -141,7 +146,7 @@ _To check if it was successful:_
 > 1. This well help keep your local copy of `carrot` synced with the latest changes
 > 2. If this was successful you should see upstream when you run `git remote -v`
 
-## 7. Installing Node.js + NPM
+## 8. Installing Node.js + NPM
 > 💡 **Why it's useful**
 >
 > TBD
@@ -156,7 +161,7 @@ _To check if it was successful:_
 
 [📜 How to install nodejs on Ubuntu 18.04](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/)
 
-## 8. Installing Visual Studio Code IDE
+## 9. Installing Visual Studio Code IDE
 > 💡 **Why it's useful**
 >
 > TBD

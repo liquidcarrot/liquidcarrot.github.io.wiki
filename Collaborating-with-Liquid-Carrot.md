@@ -136,8 +136,11 @@ https://scrimba.com/g/ges6
 
 # 🧠 Getting familiar with Neural Networks
 
-### 📜 Absolute Basic Explanation of Neural Networks
+#### 📜 Absolute Basic Explanation of Neural Networks
 https://becominghuman.ai/making-a-simple-neural-network-2ea1de81ec20
+
+#### 🎥 Intro to mechanics of Neural Networks (playlist)
+https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
 
 # 💯 Best practices 
 

@@ -134,6 +134,11 @@ https://scrimba.com/g/gintrotoes6
 #### ▶️ Modern JavaScript (ES6+)
 https://scrimba.com/g/ges6
 
+# 🧠 Getting familiar with Neural Networks
+
+### 📜 Absolute Basic Explanation of Neural Networks
+https://becominghuman.ai/making-a-simple-neural-network-2ea1de81ec20
+
 # 💯 Best practices 
 
 #### 📜 Test Driven Development by Eric Elliot

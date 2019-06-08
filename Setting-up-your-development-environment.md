@@ -51,11 +51,11 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 >
 > TBD
 
+![Adding SSH keys to Github](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/github-add-ssh-keys-guide.png)
+
+❗ **Just below the heading, choose your operating system**
+
 [📜 Adding a new SSH key to your GitHub account](https://help.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account)
-
-❗ Make sure to click on your operating system 
-
-![Adding SSH keys to Github ](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/github-add-ssh-keys-guide.png)
 
 ## 4. Installing Git
 > 💡 **Why it's useful**
@@ -68,12 +68,9 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 **Ubuntu Linux**
 
-❗ Use: "Installing Git with Default Packages"
+❗ **Use "Installing Git with Default Packages"**
 
-[📜 How to install Git on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18-04)
-
-> Notes:
-> 1. If you're already using VSCode you don't need this
+[📜 Install Git on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18-04#installing-git-with-default-packages)
 
 ## 5. Configuring Git
 > 💡 **Why it's useful**
@@ -84,9 +81,9 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 >
 > TBD
 
-❗ Use: "Setting your git username for every repository"
+❗ **Use "Setting your git username for every repository"**
 
-https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer
+[📜 Basic git configuration](https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer)
 
 ### Guides & Resources
 
@@ -105,25 +102,29 @@ https://www.katacoda.com/courses/git/
 >
 > TBD
 
-To edit your git configuration file type this into your terminal
-`git config --edit --global`
+We'll be editing the `.gitconfig` file directly to save some typing
 
-Copy and paste the following on a newline immediately after your [user] settings
-```
-[push]
-    default = simple
-[core]
-    autocrlf = input
-[alias]
-    s = status -s
-    lg = log --oneline --decorate --graph
-    g = grep --break --heading --line-number
-[pull]
-    rebase = true
-```
+1. Copy this into your terminal
 
-_For some crazy git config settings, check this out!_
-📜 https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29
+   `git config --edit --global`
+
+2. Copy this on a newline immediately after your last `[user]` setting
+   ```
+   [push]
+       default = simple
+   [core]
+       autocrlf = input
+   [alias]
+       s = status -s
+       lg = log --oneline --decorate --graph
+       g = grep --break --heading --line-number
+   [pull]
+       rebase = true
+   ```
+
+**Extra**
+
+[📜 Extended config settings](https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29)
 
 
 ## 7. Forking & cloning a repo from Github
@@ -168,7 +169,7 @@ _To check if it was successful:_
 
 **Ubuntu Linux**
 
-❗ Use "Install Node.js from the NodeSource repository"
+❗ **Use "Install Node.js from the NodeSource repository"**
 
 [📜 How to install nodejs on Ubuntu 18.04](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/)
 

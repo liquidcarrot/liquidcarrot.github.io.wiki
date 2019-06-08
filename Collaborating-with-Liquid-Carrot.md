@@ -14,6 +14,11 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 https://codepen.io/
 
+#### 📜 Markdown Syntax Cheatsheet
+> Markdown is a way to style text on the web. This syntax is used to build the explanation for code repositories the "README", within JSDoc documentation to style descriptions and links, in GitHub issues to format code and text, and in markdown enabled chats like Gitter.
+ 
+https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
+
 ***
 
 

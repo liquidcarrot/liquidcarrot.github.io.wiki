@@ -1,5 +1,3 @@
-# Setting up your Development Environment
-
 ### 💻 OS: Ubuntu Linux
 
 #### 📜 Installing Node.js + NPM on Ubuntu

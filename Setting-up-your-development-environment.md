@@ -72,6 +72,10 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 [📜 Install Git on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18-04#installing-git-with-default-packages)
 
+| * | 🎓 Learn more | * |
+| - | ------------- | - |
+| - | [▶️ How-to Git: Interactive Git Tutorials](https://www.katacoda.com/courses/git/) | - |
+
 ## 5. Configuring Git
 > 💡 **Why it's useful**
 >
@@ -84,14 +88,6 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 ❗ **Use "Setting your git username for every repository"**
 
 [📜 Basic git configuration](https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer)
-
-### Guides & Resources
-
-▶️ How to Use Git: Interactive Git Tutorials
-
-_You can go straight to lesson one [here](https://www.katacoda.com/courses/git/1)_
-
-https://www.katacoda.com/courses/git/
 
 ## 6. Add a custom git configuration
 > 💡 **Why it's useful**

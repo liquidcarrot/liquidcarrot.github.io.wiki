@@ -53,6 +53,10 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 [📜 Adding a new SSH key to your GitHub account](https://help.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account)
 
+_Make sure to click on your operating system_ 
+
+![Adding SSH keys to Github ](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/github-add-ssh-keys-guide.png)
+
 ## 4. Installing Git
 > 💡 **Why it's useful**
 >

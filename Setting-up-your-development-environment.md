@@ -51,11 +51,13 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 >
 > TBD
 
-![Adding SSH keys to Github](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/github-add-ssh-keys-guide.png)
-
-❗ **Just below the heading, choose your operating system**
-
 [📜 Adding a new SSH key to your GitHub account](https://help.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account)
+
+***
+
+🤔 **Having trouble? Make sure to choose your operating system**
+
+![Adding SSH keys to Github](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/github-add-ssh-keys-guide.png)
 
 ## 4. Installing Git
 > 💡 **Why it's useful**
@@ -68,7 +70,7 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 **Ubuntu Linux**
 
-❗ **Use "Installing Git with Default Packages"**
+🔍 Use "Installing Git with Default Packages"
 
 [📜 Install Git on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-18-04#installing-git-with-default-packages)
 
@@ -85,7 +87,7 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 >
 > TBD
 
-❗ **Use "Setting your git username for every repository"**
+🔍 Use "Setting your git username for every repository"
 
 [📜 Basic git configuration](https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer)
 
@@ -165,7 +167,7 @@ _To check if it was successful:_
 
 **Ubuntu Linux**
 
-❗ **Use "Install Node.js from the NodeSource repository"**
+🔍 Use "Install Node.js from the NodeSource repository"
 
 [📜 How to install nodejs on Ubuntu 18.04](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/)
 

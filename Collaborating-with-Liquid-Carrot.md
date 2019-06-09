@@ -14,6 +14,12 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 >
 > Your local repository has a reference to `origin` i.e. your fork of the original code on GitHub and `upstream` refers to the original repository itself.
 
+![The pull-request flow](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/pull-request-illustration.png)
+
+<p align="center">
+The pull request flow
+</p>
+
 ## How to open a pull-request
 > 💡 **Why it's useful**
 >

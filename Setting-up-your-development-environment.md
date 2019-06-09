@@ -136,7 +136,7 @@ We'll be editing the `.gitconfig` file directly to save some typing
 
 1. Read this: [📜 How-to: fork a repo](https://help.github.com/en/articles/fork-a-repo)
 
-2. When cloning use this URL: `https://github.com/liquidcarrot/carrot` 
+2. When cloning use your fork URL: `git@github.com:YOUR-USERNAME/carrot.git`
 
 ## 8. Setting 🥕 Carrot as the upstream git repository
 > 💡 **Why it's useful**

@@ -20,4 +20,5 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 > Pull requests are the way that you can get your changes incorporated into the official repository. Doing this often minimizes the risk of conflicting code and gives you a chance to get feedback on your changes which can save you time!
 >
 > 📌 **More info**
->Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch. [source](https://help.github.com/en/articles/about-pull-requests)
+>
+> Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch. [source](https://help.github.com/en/articles/about-pull-requests)

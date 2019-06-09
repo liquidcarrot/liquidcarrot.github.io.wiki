@@ -17,7 +17,7 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 ## How to open a pull-request
 > 💡 **Why it's useful**
 >
-> Pull requests are the way that you can get your changes incorporated into the official repository. Doing this often minimizes the risk of conflicting code and gives you a chance to get feedback on your changes which can save you time!
+> Pull requests get your changes into the official repository. Doing this often minimizes the risk of conflicting code and allows for feedback on your work!
 >
 > 📌 **More info**
 >

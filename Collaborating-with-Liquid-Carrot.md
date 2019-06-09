@@ -16,29 +16,23 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 ![The pull-request flow](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/pull-request-illustration.png)
 
-<p align="center">
-The pull request flow
-</p>
+<p align="center">The pull request flow</p>
 
-### Follow these steps to stay synced
+***
 
-❗ Do this at the beginning of each session
+Steps to follow:
 
-1. Grab new changes from upstream by copying this into your terminal
+1. Grab new changes from upstream
 
    `git pull upstream`
 
-2. Fix any merge conflicts
+2. Fix merge conflicts (if any)
    
-   
-
-3. Add your changes to the local copy
-
-4. Push the changes from your local copy to your fork
+3. Add changes & push to your fork
 
    `git push origin`
 
-5. Once you've solved an issue or added a feature, open a pull request
+4. Open a pull request
 
 ## How to solve a merge conflict
 > 💡 **Why it's useful**

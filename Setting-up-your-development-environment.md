@@ -151,11 +151,11 @@ We'll be editing the `.gitconfig` file directly to save some typing
 
 2. Set 🥕 Carrot as your upstream by copying this into your terminal
 
-`git remote add upstream git@github.com:liquidcarrot/carrot.git`
+    `git remote add upstream git@github.com:liquidcarrot/carrot.git`
 
 3. Copy this into your terminal
 
-`git remote -v`
+    `git remote -v`
 
 4. Make sure that you see `upstream` in the list of remotes
 

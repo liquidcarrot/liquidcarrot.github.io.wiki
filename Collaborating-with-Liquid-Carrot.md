@@ -20,6 +20,66 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 The pull request flow
 </p>
 
+### Follow these steps to stay synced
+
+❗ Do this at the beginning of each session
+
+1. Grab new changes from upstream by copying this into your terminal
+
+   `git pull upstream`
+
+2. Fix any merge conflicts
+   
+   When you have a merge conflict your terminal will display a message something like the following:
+
+   ```
+   $ git status
+   On branch master
+   You have unmerged paths.
+   (fix conflicts and run "git commit")
+   (use "git merge --abort" to abort the merge)
+
+   Unmerged paths:
+   (use "git add <file>..." to mark resolution)
+
+   both modified:   merge.txt
+   ```
+
+   To resolve it manually enter the files listed and find the areas that look like this:
+
+   ```
+   $ cat merge.txt
+   <<<<<<< HEAD
+   this is some content to mess with
+   content to append
+   =======
+   totally different content to merge later
+   >>>>>>> new_branch_to_merge_later
+   ``` 
+   <p align="center">You can think of " ======= " line as the center of a conflict</p>
+
+
+   Make the changes that you want
+
+    ```
+   $ cat merge.txt
+   content to append
+   totally different content to merge later
+   ``` 
+   <p align="center">Manually merged with parts of each</p>
+
+   Commit the results
+
+   `git commit -m "merged and resolved the conflict in merge.txt"`
+
+3. Add your changes to the local copy
+
+4. Push the changes from your local copy to your fork
+
+   `git push origin`
+
+5. Once you've solved an issue or added a feature, open a pull request
+
 ## How to open a pull-request
 > 💡 **Why it's useful**
 >

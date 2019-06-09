@@ -27,12 +27,16 @@ Steps to follow:
    `git pull upstream`
 
 2. Fix merge conflicts (if any)
+
+   **[⬇️ How to solve merge conflicts](#how-to-solve-a-merge-conflict)**
    
 3. Add changes & push to your fork
 
    `git push origin`
 
 4. Open a pull request
+
+   **[⬇️ How to open a pull-request](#how-to-open-a-pull-request)**
 
 ## How to solve a merge conflict
 > 💡 **Why it's useful**

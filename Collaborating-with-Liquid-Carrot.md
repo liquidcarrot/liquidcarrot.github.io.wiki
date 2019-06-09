@@ -110,3 +110,12 @@ Steps to follow:
 _Make sure to allow edits from maintainers!_
 
 **[📜 Creating a Pull Request from a Fork](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork)**
+
+## How to open a good issue
+> 💡 **Why it's useful**
+>
+> TBD
+>
+> 📌 **More info**
+>
+> TBD

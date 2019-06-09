@@ -38,8 +38,9 @@ https://scrimba.com/g/ges6
 #### 📜 Absolute Basic Explanation of Neural Networks
 https://becominghuman.ai/making-a-simple-neural-network-2ea1de81ec20
 
-#### 🎥 Intro to mechanics of Neural Networks (playlist)
-https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+#### 📜 [A Step by Step Back-propagation Example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)
+
+[🎥 "But what *is* a Neural Network?"](https://www.youtube.com/watch?v=aircAruvnKk) (Part of a 4 part series)
 
 # 💯 Best practices 
 
@@ -57,3 +58,6 @@ https://medium.com/javascript-scene/elements-of-javascript-style-caa8821cb99f
 
 #### 📜 Writing Good Commit Messages
 https://chris.beams.io/posts/git-commit/
+
+#### 📖 Benchmarking Library
+https://benchmarkjs.com/

@@ -38,6 +38,11 @@ Steps to follow:
 
    **[⬇️ How to open a pull-request](#how-to-open-a-pull-request)**
 
+| * | 🎓 Learn more | * |
+| - | ------------- | - |
+| - | [📜 Writing good commit messages](https://chris.beams.io/posts/git-commit/) | - |
+
+
 ## How to solve a merge conflict
 > 💡 **Why it's useful**
 >
@@ -89,6 +94,9 @@ Steps to follow:
 
    `git commit -m "merged and resolved the conflict in merge.txt"`
 
+| * | 🎓 Learn more | * |
+| - | ------------- | - |
+| - | [📜 Writing good commit messages](https://chris.beams.io/posts/git-commit/) | - |
 
 ## How to open a pull-request
 > 💡 **Why it's useful**

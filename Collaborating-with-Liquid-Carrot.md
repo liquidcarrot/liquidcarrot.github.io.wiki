@@ -8,8 +8,8 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 ## Keeping changes synced with upstream
 > 💡 **Why it's useful**
 >
-> When you make changes, you usually want to send them back "upstream" so they make it into that repository so that everyone pulling from the same source is working with all the same changes.
+> If you add changes without syncing from upstream first you run into the risk of having conflicting changes with other contributors! Once you make changes, you usually want to send them back "upstream" to the official repository so that everyone pulling from it is working with the same code.
 >
 > 📌 **More info**
 >
-> Your local copy of the code (on your computer) will have a reference to `origin` which is your own repo created when you forked (copied) the original code on GitHub. `upstream` generally refers to that original repo that was forked. The name comes from the analogy of a river, where water flows from the source `downstream`, pushing `upstream` refers to sending code back up the way it came to the original source.
+> Your local repo have a reference to `origin` which is your fork of the original code on GitHub. `upstream` generally refers to that original repo from which the fork was created.

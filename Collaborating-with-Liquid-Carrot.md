@@ -30,7 +30,26 @@ The pull request flow
 
 2. Fix any merge conflicts
    
-   When you have a merge conflict your terminal will display a message something like the following:
+   
+
+3. Add your changes to the local copy
+
+4. Push the changes from your local copy to your fork
+
+   `git push origin`
+
+5. Once you've solved an issue or added a feature, open a pull request
+
+## How to solve a merge conflict
+> 💡 **Why it's useful**
+>
+> Merging and conflicts are a common part of the Git experience. Conflicts generally arise when two people have changed the same lines in a file, or if one developer deleted a file while another developer was modifying it. [source](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts)
+>
+> 📌 **More info**
+>
+> Conflicts only affect the developer conducting the merge, the rest of the team is unaware of the conflict. Git will mark the file as being conflicted and halt the merging process. [source](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts)
+
+1. When a merge conflict happens your terminal will display something like this:
 
    ```
    $ git status
@@ -45,7 +64,7 @@ The pull request flow
    both modified:   merge.txt
    ```
 
-   To resolve it manually enter the files listed and find the areas that look like this:
+2. To resolve it manually, enter the files listed and find the areas that look like this:
 
    ```
    $ cat merge.txt
@@ -56,29 +75,22 @@ The pull request flow
    totally different content to merge later
    >>>>>>> new_branch_to_merge_later
    ``` 
-   <p align="center">You can think of " ======= " line as the center of a conflict</p>
+
+   🎓 You can think of the `=======` line as the center of a conflict
 
 
-   Make the changes that you want
+3. Make the changes that you want
 
-    ```
-   $ cat merge.txt
+   ```
    content to append
    totally different content to merge later
    ``` 
-   <p align="center">Manually merged with parts of each</p>
+   <p align="center">The new merge.txt</p>
 
-   Commit the results
+4. Commit the results
 
    `git commit -m "merged and resolved the conflict in merge.txt"`
 
-3. Add your changes to the local copy
-
-4. Push the changes from your local copy to your fork
-
-   `git push origin`
-
-5. Once you've solved an issue or added a feature, open a pull request
 
 ## How to open a pull-request
 > 💡 **Why it's useful**

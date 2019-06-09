@@ -12,7 +12,7 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 >
 > 📌 **More info**
 >
-> Your local repo have a reference to `origin` which is your fork of the original code on GitHub. `upstream` generally refers to that original repo from which the fork was created.
+> Your local repository has a reference to `origin` i.e. your fork of the original code on GitHub and `upstream` refers to the original repository itself.
 
 ## How to open a pull-request
 > 💡 **Why it's useful**

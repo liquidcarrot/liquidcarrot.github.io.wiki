@@ -114,8 +114,16 @@ _Make sure to allow edits from maintainers!_
 ## How to open a good issue
 > 💡 **Why it's useful**
 >
-> TBD
+> GitHub issues are where discussions about the project happen. Getting good at writing GitHub issues will get you more help building your projects. [source](https://github.com/codeforamerica/howto/blob/master/Good-GitHub-Issues.md)
 >
 > 📌 **More info**
 >
 > TBD
+
+First, the mechanics of creating an issue
+
+**[📜 Creating an Issue on GitHub](https://help.github.com/en/articles/creating-an-issue)**
+
+Then, guidelines for writing a good issue 
+
+**[📜 How We Write GitHub Issues](https://wiredcraft.com/blog/how-we-write-our-github-issues/)**

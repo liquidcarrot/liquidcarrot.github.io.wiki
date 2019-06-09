@@ -125,7 +125,7 @@ We'll be editing the `.gitconfig` file directly to save some typing
 [📜 Extended config settings](https://gist.github.com/scottnonnenberg/fefa3f65fdb3715d25882f3023b31c29)
 
 
-## 7. Forking & cloning a repo from Github
+## 7. Forking & cloning 🥕 Carrot from Github
 > 💡 **Why it's useful**
 >
 > TBD
@@ -138,25 +138,28 @@ We'll be editing the `.gitconfig` file directly to save some typing
 
 2. When cloning use this URL: `https://github.com/liquidcarrot/carrot` 
 
-***
+## 8. Setting 🥕 Carrot as the upstream git repository
+> 💡 **Why it's useful**
+>
+> This keeps your local copy of the `carrot` code synced with the latest changes accepted into the official repository. Without syncing your copy with upstream, changes that you make can conflict with other people's work which means you'll have to manually merge all of their changes and figure out which of yours to keep.
+>
+> 📌 **More info**
+>
+> If this was successful you should see upstream when you run `git remote -v`
 
-Immediately after successfully cloning your fork
+1. Go into the new folder `carrot` using `cd carrot/`
 
-Go into the new folder `carrot` using `cd carrot/`
-
-And then, set 🥕 Carrot as your upstream
+2. Set 🥕 Carrot as your upstream by copying this into your terminal
 
 `git remote add upstream git@github.com:liquidcarrot/carrot.git`
 
-_To check if it was successful:_
+3. Copy this into your terminal
 
 `git remote -v`
 
-> Notes:
-> 1. This well help keep your local copy of `carrot` synced with the latest changes
-> 2. If this was successful you should see upstream when you run `git remote -v`
+4. Make sure that you see `upstream` in the list of remotes
 
-## 8. Installing Node.js + NPM
+## 9. Installing Node.js + NPM
 > 💡 **Why it's useful**
 >
 > TBD
@@ -171,7 +174,7 @@ _To check if it was successful:_
 
 [📜 How to install nodejs on Ubuntu 18.04](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/)
 
-## 9. Installing Visual Studio Code IDE
+## 10. Installing Visual Studio Code IDE
 > 💡 **Why it's useful**
 >
 > TBD

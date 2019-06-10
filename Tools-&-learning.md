@@ -38,9 +38,14 @@ https://scrimba.com/g/ges6
 #### 📜 Absolute Basic Explanation of Neural Networks
 https://becominghuman.ai/making-a-simple-neural-network-2ea1de81ec20
 
-#### 📜 [A Step by Step Back-propagation Example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)
+#### 📜 A Step by Step Back-propagation Example
+https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/
 
-[🎥 "But what *is* a Neural Network?"](https://www.youtube.com/watch?v=aircAruvnKk) (Part of a 4 part series)
+#### 🎥 "But what *is* a Neural Network?" (1 out of 4 in the playlist)
+https://www.youtube.com/watch?v=aircAruvnKk
+
+#### ▶️ Neural networks in javascript
+https://scrimba.com/g/gneuralnetworks
 
 # 💯 Best practices 
 

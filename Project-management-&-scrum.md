@@ -23,7 +23,12 @@ The Scrum Team in any scrum process is divided up into 3 different categories:
 2. **Scrum Master**: ensures that all members are sticking to their tasks, and is there to help remove any blockers or impediments for the dev team, while maintaining strict transparency and communication with the product owner.
 3. **Dev Team**: the developers who do the work and execution of the product by building out the features and enhancements defined by the product owner. Also architect, code, and test all items placed on the product log.
 
-* **A Few Notes About the Scrum Team**:
+***
+
+A few notes about the Scrum Team:
+
+### "The Scrum Team leads and manages themselves"
+
  * They are **self-organizing**: Team members can go in and out of roles at different times throughout the scrum time-box. No one team member has authority over the other, and each hold equal authority to each other in doing the best of their job at the time available dependent on their strengths and individual abilities.
  * Need to find tightly focused products to work on initially rather than broad ones.
  

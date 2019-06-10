@@ -1,5 +1,9 @@
 # An Overview of Scrum :)
 
+![Scrum cycle visualization](https://github.com/liquidcarrot/liquidcarrot.github.io/blob/master/wiki/scrum-cycle.jpeg)
+
+<p align="center">A scrum cycle visualized</p>
+
 ## How to scrum via PluralSight Course Notes
 
 

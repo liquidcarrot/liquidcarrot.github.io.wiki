@@ -13,20 +13,6 @@
 * Fundamentally, it takes a really big project or product idea, breaks it down into several increments via smaller tasks or items (by defining certain feature sets or enhancements), and combines an iterative feedback loop for each increment added to test: functionality, value add, and maintaining the quality build out of a product; all under a pre-determined time-box.
   * **Timebox**: a set of schedules to be able to define and build out incremental items (features or enhancements) through a series of sprints (30 min, 2 days, 1 week, 2 weeks) depending on the complexity of the project.
 
-### Key values of scrum
-1. Focus
-   * Limiting the number of items worked on
-   * Produces higher quality work
-   * Faster than multi-tasking
-2. Collaboration
-   * Cross-functional teams
-   * Work closely together
-   * Take on greater challenges than as individuals 
-3. Transparency
-   * Open communication with team
-   * Sharing project plans
-   * Discussing how the team can improve
-
 ## The Scrum Team:
 The Scrum Team in any scrum process is divided up into 3 different categories:
 1. **Product Owner**: usually hired by a client or business, the source of knowledge for the product who defines and communicates the product vision with the rest of the team, and ensures the backlog accurately represents the product vision at hand

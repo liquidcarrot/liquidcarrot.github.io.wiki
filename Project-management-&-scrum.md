@@ -4,10 +4,7 @@
 
 <p align="center">A scrum cycle visualized</p>
 
-## How to scrum via PluralSight Course Notes
-
-
-### What is "Scrum":
+## What is "Scrum":
 * Scrum is a framework that is used by teams in high agile environments that need to adapt to change quikcly, effectively, and in the most efficient way possible.
 * It was built off of Empiricism: 
   * Which means that the only knowledge known is that of past experiences. 
@@ -16,7 +13,7 @@
 * Fundamentally, it takes a really big project or product idea, breaks it down into several increments via smaller tasks or items (by defining certain feature sets or enhancements), and combines an iterative feedback loop for each increment added to test: functionality, value add, and maintaining the quality build out of a product; all under a pre-determined time-box.
   * **Timebox**: a set of schedules to be able to define and build out incremental items (features or enhancements) through a series of sprints per item (30 min, 2 days, 1 week, 2 weeks) depending on the complexity of the added item.
 
-### The Scrum Team:
+## The Scrum Team:
 The Scrum Team in any scrum process is divided up into 3 different categories:
 1. **Product Owner**: usually hired by a client or business, the source of knowledge for the product who defines and communicates the product vision with the rest of the team, and ensures the backlog accurately represents the product vision at hand
 * **Product Backlog**: the list of items necessary for the creation and definition of the product
@@ -27,7 +24,7 @@ The Scrum Team in any scrum process is divided up into 3 different categories:
  * They are **self-organizing**: Team members can go in and out of roles at different times throughout the scrum time-box. No one team member has authority over the other, and each hold equal authority to each other in doing the best of their job at the time available dependent on their strengths and individual abilities.
  * Need to find tightly focused products to work on initially rather than broad ones.
  
- ### Defining Sprints:
+## Defining Sprints:
  * **Sprint Questions**:
    * What will we deliver?
    * How will we deliver it?
@@ -51,7 +48,7 @@ The Scrum Team in any scrum process is divided up into 3 different categories:
  * Add Business Value: have a shippable product due a few sprints before finalized date of product release, but have added feature sets that add 'less' value to the product at the final 2 sprints.
    * i.e. make it look pretty at the end.
    
-### Fundamentals of an Ideal Product Backlog:
+## Fundamentals of an Ideal Product Backlog:
 * **Product Backlog**: 
   * An ordered list of everything that might be needed in the product.
   * The single source of requirements for any changes to be made to the product.

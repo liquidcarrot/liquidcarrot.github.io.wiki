@@ -45,6 +45,9 @@ The Scrum Team in any scrum process is divided up into 3 different categories:
 * **Some Sprint Notes**:
  * Predictability of a sprint is the goal, not velocity
    * **Velocity**: the amount of items completed in a given period of time
+ * Agile helps **deliver to market** sooner, which is not the same as velocity
+   * Delivering value as fast possible by working in smaller increments
+   * Allows for a tighter feedback loop that may simplify the project
  * Add Business Value: have a shippable product due a few sprints before finalized date of product release, but have added feature sets that add 'less' value to the product at the final 2 sprints.
    * i.e. make it look pretty at the end.
    

@@ -22,15 +22,19 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 Steps to follow:
 
-1. Grab new changes from upstream
+1. Move to your master branch
+
+   `git checkout master`
+
+2. Grab new changes from upstream
 
    `git pull upstream`
 
-2. Fix merge conflicts (if any)
+3. Fix merge conflicts (if any)
 
    **[⬇️ How to solve merge conflicts](#how-to-solve-a-merge-conflict)**
    
-3. Add changes & push to your fork
+4. Add changes & push to your fork
 
    `git push origin`
 

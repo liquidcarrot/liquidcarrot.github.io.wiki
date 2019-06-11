@@ -89,7 +89,19 @@ To help you get started we've curated a list of guides and steps to follow. Plea
 
 🔍 Use "Setting your git username for every repository"
 
-[📜 Basic git configuration](https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer)
+[📜 Setting your git username](https://help.github.com/en/articles/setting-your-username-in-git#setting-your-git-username-for-every-repository-on-your-computer)
+
+[📜 Setting your git email](https://help.github.com/en/articles/setting-your-commit-email-address-in-git)
+
+To check that it worked copy this into your terminal
+
+**Linux**
+
+`cat ~/.gitconfig`
+
+**Windows**
+
+`get-content TBD`
 
 ## 6. Add a custom git configuration
 > 💡 **Why it's useful**

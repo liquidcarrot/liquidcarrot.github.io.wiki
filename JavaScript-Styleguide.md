@@ -1,5 +1,178 @@
 # Style Guide
 
+## Writing Functions
+
+**Overloading**
+
+```javascript
+// GOOD 
+const _ = require("lodash");
+...
+function website(html, css, js, options) {
+  // website(options)
+  if(!(css || js || options) && _.isPlainObject(html)) {
+    options = html;
+    html = undefined;
+  }
+  // website(html, options)
+  else if(!(js || options) && _.isPlainObject(css)) {
+    options = css;
+    css = undefined;
+  }
+  // website(html, css, options)
+  else if(!options && _.isPlainObject(js)) {
+    options = js;
+    js = undefined;
+  }
+
+  html = html || "";
+  css = css || "";
+  js = js || "";
+
+  // Code here...
+}
+
+// OKAY
+function website(html, css, js, options) {
+  // website(options)
+  if(!(css || js || options) && typeof html === "object") {
+    options = html;
+    html = undefined;
+  }
+  // website(html, options)
+  else if(!(js || options) && typeof css === "object") {
+    options = css;
+    css = undefined;
+  }
+  // website(html, css, options)
+  else if(!options && typeof js === "object") {
+    options = js;
+    js = undefined;
+  }
+
+  html = html || "";
+  css = css || "";
+  js = js || "";
+
+  // Code here...
+}
+
+// BAD
+function website(html, css, js, options) {
+  // website(options)
+  if(!(css || js || options) && typeof html === "object") {
+    options = html;
+    html = undefined;
+  }
+  // website(html, options)
+  if(!(js || options) && typeof html === "string" && typeof css === "object") {
+    options = css;
+    css = undefined;
+  }
+  // website(html, css, options)
+  if(!options && typeof html === "string" && typeof css === "string" && typeof js === "object") {
+    options = js;
+    js = undefined;
+  }
+
+  html = html || "";
+  css = css || "";
+  js = js || "";
+
+  // Code here...
+}
+
+// VERY BAD
+function website(html, css, js, options) {
+  // website()
+  if(!(html || css || js || options)) {
+    html = "";
+    css = "";
+    js = "";
+  }
+  // website(html)
+  if(!(css || js || options) && typeof html === "string") {
+    css = "";
+    js = "";
+  }
+  // website(options)
+  if(!(css || js || options) && typeof html === "object") {
+    options = html;
+    html = "";
+    css = "";
+    js = "";
+  }
+  // website(html, css)
+  if(!(js || options) && typeof html === "string" && typeof css === "string") {
+    js = "";
+  }
+  // website(html, options)
+  if(!(js || options) && typeof html === "string" && typeof css === "object") {
+    options = css;
+    css = "";
+    js = "";
+  }
+  // website(html, css, options)
+  if(!options && typeof html === "string" && typeof css === "string" && typeof js === "object") {
+    options = js;
+    js = "";
+  }
+
+  // Code here...
+}
+
+// VERY BAD - NEVER DO THIS!!!
+function website(html, css, js, options) {
+  // website()
+  if(!(html || css || js || options)) {
+    html = "";
+    css = "";
+    js = "";
+    // Code here...
+  }
+  // website(html)
+  if(!(css || js || options) && typeof html === "string") {
+    css = "";
+    js = "";
+    // Code here...
+  }
+  // website(options)
+  if(!(css || js || options) && typeof html === "object") {
+    options = html;
+    html = "";
+    css = "";
+    js = "";
+    // Code here...
+  }
+  // website(html, css)
+  if(!(js || options) && typeof html === "string" && typeof css === "string") {
+    js = "";
+    // Code here...
+  }
+  // website(html, options)
+  if(!(js || options) && typeof html === "string" && typeof css === "object") {
+    options = css;
+    css = "";
+    js = "";
+    // Code here...
+  }
+  // website(html, css, js)
+  if(!options && typeof html === "string" && typeof css === "string" && typeof js === "string") {
+    // Code here...
+  }
+  // website(html, css, options)
+  if(!options && typeof html === "string" && typeof css === "string" && typeof js === "object") {
+    options = js;
+    js = "";
+    // Code here...
+  }
+  // website(html, css, js, options)
+  if(!options && typeof html === "string" && typeof css === "string" && typeof js === "object") {
+    // Code here...
+  }
+}
+```
+
 ## Writing Tests
 
 **Imports**

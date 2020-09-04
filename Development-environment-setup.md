@@ -178,13 +178,19 @@ We'll be editing the `.gitconfig` file directly to save some typing
 >
 > 📌 **More info**
 >
-> TBD
+> Node.js is the backend version of JavaScript which is traditionally a language used for web-browser animations and other visual functionality on the "frontend". Today, Node.js is used for just about everything including front-end development itself. NPM is the package manager for Node.js which means you can use it import tools to make your development easier.
 
 **Ubuntu Linux**
 
 🔍 Use "Install Node.js from the NodeSource repository"
 
 [📜 How to install nodejs on Ubuntu 18.04](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/)
+
+**MacOS**
+
+🔍 CLick "macOS Installer, which has the apple logo"
+
+[🔗 Node.js Official Download page](https://nodejs.org/en/download/)
 
 ## 10. Installing Visual Studio Code IDE
 > 💡 **Why it's useful**
@@ -198,6 +204,13 @@ We'll be editing the `.gitconfig` file directly to save some typing
 **Ubuntu Linux**
 
 [📜 How to install visual studio code on Ubuntu 18.04](https://linuxize.com/post/how-to-install-visual-studio-code-on-ubuntu-18-04/)
+
+**MacOS**
+
+🔍 CLick "Mac, which has the apple logo"
+
+[🔗 VSCode Official Download page](https://code.visualstudio.com/Download)
+
 
 | * | 🎓 Learn more | * |
 | - | ------------- | - |

@@ -188,7 +188,7 @@ We'll be editing the `.gitconfig` file directly to save some typing
 
 **MacOS**
 
-🔍 CLick "macOS Installer, which has the apple logo"
+🔍 Click "macOS Installer, which has the apple logo"
 
 [🔗 Node.js Official Download page](https://nodejs.org/en/download/)
 
@@ -207,7 +207,7 @@ We'll be editing the `.gitconfig` file directly to save some typing
 
 **MacOS**
 
-🔍 CLick "Mac, which has the apple logo"
+🔍 Click "Mac, which has the apple logo"
 
 [🔗 VSCode Official Download page](https://code.visualstudio.com/Download)
 
